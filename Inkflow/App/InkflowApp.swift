@@ -81,6 +81,11 @@ struct InkflowCommands: Commands {
             Button("Keyboard Shortcuts") { editor?.showShortcuts = true }
                 .keyboardShortcut("/")
             Link("Inkflow on GitHub", destination: URL(string: "https://github.com/pronzzz/inkflow")!)
+            Link("Buy Me a Coffee", destination: Links.buyMeACoffee)
         }
     }
+}
+
+enum Links {
+    static let buyMeACoffee = URL(string: "https://buymeacoffee.com/navz.co")!
 }

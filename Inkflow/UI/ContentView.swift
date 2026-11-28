@@ -1,6 +1,7 @@
 import SwiftUI
 
 struct ContentView: View {
+    @Environment(\.openURL) private var openURL
     @ObservedObject var document: InkflowDocument
     @StateObject private var editor: Editor
     @Environment(\.undoManager) private var undoManager
@@ -46,6 +47,14 @@ struct ContentView: View {
                     Label("Layers", systemImage: "square.3.layers.3d")
                 }
                 .help("Show or hide layers (⌥⌘L)")
+            }
+            ToolbarItem(placement: .primaryAction) {
+                Button {
+                    openURL(Links.buyMeACoffee)
+                } label: {
+                    Label("Buy Me a Coffee", systemImage: "cup.and.saucer")
+                }
+                .help("Buy me a coffee")
             }
         }
         .sheet(isPresented: $editor.showShortcuts) {

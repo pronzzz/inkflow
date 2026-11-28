@@ -14,6 +14,7 @@
   <img src="https://img.shields.io/badge/macOS-14%2B-black?style=flat-square&logo=apple" alt="macOS 14 or later">
   <a href="https://github.com/pronzzz/inkflow/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/pronzzz/inkflow/ci.yml?branch=main&style=flat-square&label=tests" alt="Tests"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-black?style=flat-square" alt="MIT license"></a>
+  <a href="https://buymeacoffee.com/navz.co"><img src="https://img.shields.io/badge/buy_me_a_coffee-black?style=flat-square&logo=buymeacoffee&logoColor=white" alt="Buy me a coffee"></a>
 </p>
 
 ![Inkflow with a sketch, a diagram and notes on a paper background](docs/screenshots/light.png)
@@ -121,3 +122,5 @@ Issues and pull requests are welcome. Please keep changes small and focused, run
 ## License
 
 [MIT](LICENSE) © 2026 Pranav Dwivedi
+
+If Inkflow is useful to you, you can [buy me a coffee](https://buymeacoffee.com/navz.co).
