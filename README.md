@@ -37,7 +37,7 @@ Inkflow sits between Preview's markup tools and a full painting app. Open it, dr
 
 ## Install
 
-1. Download **Inkflow-2.0.0.dmg** from the [latest release](https://github.com/pronzzz/inkflow/releases/latest).
+1. Download **Inkflow-2.0.1.dmg** from the [latest release](https://github.com/pronzzz/inkflow/releases/latest).
 2. Open it and drag **Inkflow** into **Applications**.
 3. The first time you open Inkflow, macOS will say it can't check it for malware, because the app is not notarized. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
 

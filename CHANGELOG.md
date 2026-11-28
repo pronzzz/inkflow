@@ -2,6 +2,12 @@
 
 All notable changes to Inkflow are listed here. Versions follow [Semantic Versioning](https://semver.org).
 
+## [2.0.1] - 2026-11-28
+
+### Added
+
+- A **Buy Me a Coffee** button in the window toolbar and a matching item in the Help menu, for anyone who wants to support Inkflow.
+
 ## [2.0.0] - 2026-11-03
 
 Inkflow 2 is a ground-up rewrite. The canvas is now a native AppKit view with a much faster renderer, the interface is a single quiet tool bar, and the features 1.0 advertised but did not have (saving, export, Quick Look, an infinite canvas, single-key shortcuts) now work.
